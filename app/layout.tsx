@@ -4,6 +4,7 @@ import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import SchemaMarkup from "../components/SchemaMarkup";
 import WhatsAppFloat from "../components/WhatsAppFloat";
+import { brandMetadata } from "../lib/metadata";
 import { site } from "../lib/site";
 import "./globals.css";
 
@@ -23,25 +24,25 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Al Amana Technologies | Digital Agency Salalah",
+    default: brandMetadata.title,
     template: "%s",
   },
-  description: "Website design, software development and digital services from Al Amana Technologies in Salalah, Oman.",
+  description: brandMetadata.description,
   applicationName: site.name,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_OM",
     siteName: site.name,
-    title: "Al Amana Technologies | Digital Agency Salalah",
-    description: "Website design, software development and digital services from Al Amana Technologies in Salalah, Oman.",
+    title: brandMetadata.title,
+    description: brandMetadata.description,
     url: site.url,
     images: [{ url: site.officeImage, alt: "Al Amana Technologies office in Salalah, Oman" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Al Amana Technologies | Digital Agency Salalah",
-    description: "Website design, software development and digital services from Al Amana Technologies in Salalah, Oman.",
+    title: brandMetadata.title,
+    description: brandMetadata.description,
     images: [site.officeImage],
   },
 };
@@ -58,7 +59,15 @@ const localBusinessSchema = {
   "@id": `${site.url}/#business`,
   name: site.name,
   url: site.url,
+  logo: `${site.url}${site.logoImage}`,
   telephone: site.phone,
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: site.phone,
+    contactType: "customer service",
+    areaServed: "OM",
+    availableLanguage: ["English"],
+  },
   image: `${site.url}${site.officeImage}`,
   description: "Website design, web applications, custom software, mobile apps, branding and digital services in Salalah, Oman.",
   address: {
@@ -75,6 +84,7 @@ const localBusinessSchema = {
     { "@type": "Country", name: "Oman" },
     { "@type": "Place", name: "Gulf Cooperation Council" },
   ],
+  hasMap: site.mapUrl,
   sameAs: [site.mapUrl],
 };
 

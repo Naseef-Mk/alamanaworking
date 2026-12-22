@@ -7,12 +7,11 @@ import ProcessTimeline from "../components/ProcessTimeline";
 import SchemaMarkup from "../components/SchemaMarkup";
 import ServiceCard from "../components/ServiceCard";
 import { services, solutions } from "../data/seoPages";
-import { pageMetadata } from "../lib/metadata";
+import { brandMetadata, pageMetadata } from "../lib/metadata";
 import { site } from "../lib/site";
 
 export const metadata = pageMetadata({
-  title: "Al Amana Technologies | Digital Agency Salalah",
-  description: "Website design, software development, branding and digital services from Al Amana Technologies in Salalah, Oman.",
+  ...brandMetadata,
   path: "/",
 });
 
@@ -32,6 +31,10 @@ const homeFaqs = [
   {
     question: "Can you build software for restaurant or salon bookings?",
     answer: "Restaurant menus, ordering requests, salon service pages and appointment workflows can be discussed. Integrations depend on the chosen provider and operational requirements.",
+  },
+  {
+    question: "Can you develop ERP software for laundry, schools or travel agencies?",
+    answer: "We can scope laundry management, school administration and travel agency booking workflows. Any airline or GDS integration depends on authorized provider access and agreed technical requirements.",
   },
   {
     question: "How do I get a project estimate?",

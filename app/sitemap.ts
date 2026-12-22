@@ -14,19 +14,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...fixedRoutes.map((route) => ({
       url: `${site.url}${route.path}`,
-      lastModified: new Date(),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     })),
     ...services.map((page) => ({
       url: `${site.url}/services/${page.slug}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
     ...solutions.map((page) => ({
       url: `${site.url}/solutions/${page.slug}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

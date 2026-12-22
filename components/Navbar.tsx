@@ -20,7 +20,7 @@ export default function Navbar() {
             className="h-9 w-9 object-contain sm:h-11 sm:w-11"
             height={44}
             priority
-            src="/images/al-amana-logo.png"
+            src={site.logoImage}
             width={44}
           />
           <span className="whitespace-nowrap font-display text-[11px] font-extrabold tracking-wide text-ink sm:text-sm">

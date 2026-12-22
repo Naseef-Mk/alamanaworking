@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { site } from "./site";
 
+export const brandMetadata = {
+  title: "Website Design Salalah | Al Amana Technologies",
+  description: "Affordable, reliable website design and software development in Salalah, Dhofar and Oman. Build a website, web app or custom software around your needs.",
+} as const;
+
 type MetadataInput = {
   title: string;
   description: string;
