@@ -1,29 +1,26 @@
 {
-  "name": "alamanatech-redesign",
-  "version": "1.0.0",
-  "type": "module",
-  "license": "MIT",
+  "name": "al-amana-technologies",
+  "version": "2.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.4.1",
   "scripts": {
-    "predev": "node scripts/generate-seo-pages.js && node scripts/generate-sitemap.js",
-    "dev": "vite --host",
-    "prebuild": "node scripts/generate-seo-pages.js && node scripts/generate-sitemap.js",
-    "build": "vite build",
-    "start": "vite preview --host",
-    "preview": "vite preview --host",
-    "check": "tsc --noEmit",
-    "sitemap": "node scripts/generate-sitemap.js"
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "check": "tsc --noEmit"
   },
   "dependencies": {
-    "react": "^19.2.1",
-    "react-dom": "^19.2.1"
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@types/node": "^24.7.0",
     "@types/react": "^19.2.1",
     "@types/react-dom": "^19.2.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "typescript": "5.6.3",
-    "vite": "^6.4.0"
-  },
-  "packageManager": "pnpm@10.4.1+sha512.c753b6c3ad7afa13af388fa6d808035a008e30ea9993f58c6663e2bc5ff21679aa834db094987129aa4d488b86df57f7b634981b2f827cdcacc698cc0cfb88af"
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3"
+  }
 }

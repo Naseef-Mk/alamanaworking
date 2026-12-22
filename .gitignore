@@ -6,13 +6,9 @@
 dist/
 build/
 *.dist
-/client/website-design-salalah/
-/client/web-development-oman/
-/client/software-development-oman/
-/client/mobile-app-development-oman/
-/client/graphic-design-salalah/
-/client/logo-design-oman/
-/client/ecommerce-development-oman/
+.next/
+out/
+.vercel/
 
 # Environment variables
 .env
@@ -114,6 +110,3 @@ temp/
 
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
-
-# Manus version file (auto-generated, not part of source)
-client/public/__manus__/version.json
