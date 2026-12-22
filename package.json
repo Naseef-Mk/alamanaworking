@@ -4,7 +4,9 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
+    "predev": "node scripts/generate-seo-pages.js && node scripts/generate-sitemap.js",
     "dev": "vite --host",
+    "prebuild": "node scripts/generate-seo-pages.js && node scripts/generate-sitemap.js",
     "build": "vite build",
     "start": "vite preview --host",
     "preview": "vite preview --host",

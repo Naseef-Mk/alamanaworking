@@ -6,6 +6,13 @@
 dist/
 build/
 *.dist
+/client/website-design-salalah/
+/client/web-development-oman/
+/client/software-development-oman/
+/client/mobile-app-development-oman/
+/client/graphic-design-salalah/
+/client/logo-design-oman/
+/client/ecommerce-development-oman/
 
 # Environment variables
 .env

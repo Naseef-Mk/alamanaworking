@@ -20,9 +20,11 @@ const services: {
   description: string;
   items: string[];
   number: string;
+  slug: string;
 }[] = [
   {
     number: "01",
+    slug: "website-design-salalah",
     category: "Development",
     title: "Website design",
     description: "Affordable, reliable website design and web development for businesses in Salalah and across Oman.",
@@ -30,6 +32,7 @@ const services: {
   },
   {
     number: "02",
+    slug: "web-development-oman",
     category: "Development",
     title: "Web applications",
     description: "Custom web app development for useful online tools, portals, and everyday business workflows.",
@@ -37,6 +40,7 @@ const services: {
   },
   {
     number: "03",
+    slug: "software-development-oman",
     category: "Development",
     title: "Custom software",
     description: "Business software and computer solutions shaped around the way your team actually works.",
@@ -44,6 +48,7 @@ const services: {
   },
   {
     number: "04",
+    slug: "mobile-app-development-oman",
     category: "Development",
     title: "Mobile apps",
     description: "Mobile experiences designed to feel at home on iOS and Android.",
@@ -51,6 +56,7 @@ const services: {
   },
   {
     number: "05",
+    slug: "logo-design-oman",
     category: "Design",
     title: "Brand identity",
     description: "A distinctive visual identity that helps people recognize your business.",
@@ -58,10 +64,19 @@ const services: {
   },
   {
     number: "06",
+    slug: "graphic-design-salalah",
     category: "Design",
     title: "Graphic design",
     description: "Clear, polished visuals for your campaigns, social channels, and print.",
     items: ["Posters and banners", "Social media graphics", "Packaging design", "Print collateral"],
+  },
+  {
+    number: "07",
+    slug: "ecommerce-development-oman",
+    category: "Development",
+    title: "E-commerce websites",
+    description: "Online stores planned around your products, customers, and day-to-day operations.",
+    items: ["Storefront design", "Product pages", "Mobile shopping", "Checkout planning"],
   },
 ];
 
@@ -261,7 +276,7 @@ export default function Home() {
           <div className="layout hero-grid">
             <div className="hero-copy reveal">
               <div className="eyebrow"><span className="eyebrow-dot" /> DIGITAL STUDIO · SALALAH, OMAN</div>
-              <h1>Affordable digital work. <span>Made to move you forward.</span></h1>
+              <h1>Website Design, Software Development &amp; Digital Solutions <span>in Salalah, Oman</span></h1>
               <p className="hero-description">
                 Reliable website design, web apps, and software for businesses in Salalah and across Oman.
                 Thoughtful digital work, made around your goals and budget.
@@ -366,7 +381,7 @@ export default function Home() {
                     <span className="service-number">{service.number}</span>
                     <span className="service-category">{service.category}</span>
                   </div>
-                  <h3>{service.title}</h3>
+                  <h3><a href={`/${service.slug}/`}>{service.title}</a></h3>
                   <p>{service.description}</p>
                   <ul>
                     {service.items.map((item) => <li key={item}>{item}</li>)}
